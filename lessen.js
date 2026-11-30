@@ -6,7 +6,22 @@
   Een lege lijst [] toont "Nog geen materiaal".
 */
 const LESSEN = [
-  { nr: 1,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 1,
+    woorden: [
+      { titel: "Moeilijke woorden les 1", link: "https://www.bookwidgets.com/play/MJX-x_o3-iQAErJRgyQAAA/2H9PJ2W/rbw-woorden-les?teacher_id=5224745826516992" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 1", link: "https://www.bookwidgets.com/play/vCu8zac8-iQAFiklwcQAAA/3H6HP3Y/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/EhGR2QE0-iQAEvfXayQAAA/QH98UQP/rbw-huiswerk-le?teacher_id=5224745826516992" },
+      { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/T1hV9aYN-iQAF0NNWyQAAA/RH9QXR2/rbw-extra-oefen?teacher_id=5224745826516992" },
+      { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/LJiqaLAN-iQAEQnbccQAAA/DH7S9DG/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    filmpjes: [
+      { titel: "Filmpje les 1", link: "https://www.youtube.com/watch?v=NGAYzmEZaGA" },
+    ],
+  },
   { nr: 2,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 3,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 4,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
