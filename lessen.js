@@ -49,7 +49,18 @@ const LESSEN = [
       { titel: "Filmpje les 3", link: "https://www.youtube.com/watch?v=UWQPHT3gTt8" },
     ],
   },
-  { nr: 4,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 4,
+    woorden: [
+      { titel: "Moeilijke woorden les 4", link: "https://www.bookwidgets.com/play/SJAB6S4" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 4", link: "https://www.bookwidgets.com/play/FH94AFX" },
+    ],
+    oefenen: [],
+    filmpjes: [
+      { titel: "Filmpje les 4", link: "https://www.youtube.com/watch?v=E7_rRe5IBew" },
+    ],
+  },
   { nr: 5,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 6,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 7,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
