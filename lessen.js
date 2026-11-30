@@ -6,14 +6,14 @@
   Een lege lijst [] toont "Nog geen materiaal".
 */
 const LESSEN = [
-  { nr: 1,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 2,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 3,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 4,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 5,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 6,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 7,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 8,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 9,  woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
-  { nr: 10, woorden: [], huiswerk: [], oefenen: [{ titel: "Verkeerswoorden oefenen", link: "https://kurtbraeye-pixel.github.io/verkeerswoorden/" }], filmpjes: [] },
+  { nr: 1,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 2,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 3,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 4,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 5,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 6,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 7,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 8,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 9,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 10, woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
 ];
