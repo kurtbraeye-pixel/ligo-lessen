@@ -9,6 +9,15 @@
 
   const doel = document.getElementById("lessen");
 
+  // "Klaar"-vinkjes: bewaard op het toestel van de cursist zelf
+  const OPSLAG = "rijbewijsB-klaar";
+  let klaar = {};
+  try { klaar = JSON.parse(localStorage.getItem(OPSLAG)) || {}; } catch (e) { klaar = {}; }
+  function bewaar() {
+    try { localStorage.setItem(OPSLAG, JSON.stringify(klaar)); } catch (e) { /* niet erg */ }
+  }
+  const VINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
   function maak(tag, klasse, tekst) {
     const el = document.createElement(tag);
     if (klasse) el.className = klasse;
@@ -21,8 +30,15 @@
     det.name = "les"; // maar één les tegelijk open
     det.id = "les-" + les.nr;
     const sum = maak("summary");
-    sum.innerHTML = '<span class="nr">' + les.nr + '</span><span>Les ' + les.nr + '</span>';
+    sum.innerHTML = '<span class="nr">' + les.nr + '</span><span>Les ' + les.nr + '</span><span class="teller"></span>';
     det.appendChild(sum);
+    const teller = sum.querySelector(".teller");
+    const lesLinks = [];
+    function telOp() {
+      const n = lesLinks.filter(function (l) { return klaar[l]; }).length;
+      teller.textContent = lesLinks.length ? n + "/" + lesLinks.length + " klaar" : "";
+      teller.classList.toggle("alles", lesLinks.length > 0 && n === lesLinks.length);
+    }
 
     const inhoud = maak("div", "inhoud");
     ONDERDELEN.forEach(function (o) {
@@ -52,13 +68,29 @@
             e.preventDefault();
             openKijker(it.titel, it.link);
           });
-          li.appendChild(a); ul.appendChild(li);
+          const vink = maak("button", "vink");
+          vink.type = "button";
+          vink.innerHTML = VINK + "<span>Klaar</span>";
+          vink.setAttribute("aria-label", it.titel + " klaar");
+          function toon() {
+            const aan = !!klaar[it.link];
+            vink.setAttribute("aria-pressed", aan);
+            li.classList.toggle("is-klaar", aan);
+          }
+          vink.addEventListener("click", function () {
+            if (klaar[it.link]) delete klaar[it.link]; else klaar[it.link] = Date.now();
+            bewaar(); toon(); telOp();
+          });
+          toon();
+          lesLinks.push(it.link);
+          li.appendChild(a); li.appendChild(vink); ul.appendChild(li);
         });
         blok.appendChild(ul);
       }
       inhoud.appendChild(blok);
     });
     det.appendChild(inhoud);
+    telOp();
     doel.appendChild(det);
   });
 

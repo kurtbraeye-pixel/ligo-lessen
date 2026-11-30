@@ -21,7 +21,7 @@ main{width:min(760px,100% - 32px);margin:auto;padding:20px 0}
 .les[open]{border-color:var(--teal)}
 .les summary{list-style:none;display:flex;align-items:center;gap:14px;padding:12px 16px;min-height:64px;cursor:pointer;font-weight:700;font-size:1.25rem}
 .les summary::-webkit-details-marker{display:none}
-.les summary::after{content:"";margin-left:auto;width:12px;height:12px;border-right:3px solid var(--donker);border-bottom:3px solid var(--donker);transform:rotate(45deg);transition:transform .2s}
+.les summary::after{content:"";margin-left:8px;width:12px;height:12px;border-right:3px solid var(--donker);border-bottom:3px solid var(--donker);transform:rotate(45deg);transition:transform .2s}
 .les[open] summary::after{transform:rotate(-135deg)}
 .les summary:focus-visible{outline:3px solid var(--donker);outline-offset:-3px}
 .nr{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--teal);color:#fff;font-size:1.2rem}
@@ -32,6 +32,17 @@ main{width:min(760px,100% - 32px);margin:auto;padding:20px 0}
 .blok h2 img,.blok h2 .svg{width:40px;height:40px;flex:none}
 .blok h2 .svg{color:#000;display:block}
 .blok ul{list-style:none;margin:8px 0 2px;padding:0;display:grid;gap:6px}
+.blok li{display:flex;gap:6px;align-items:stretch}
+.blok li a{flex:1;min-width:0}
+.vink{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:64px;padding:4px;border:2px solid var(--lijn);border-radius:10px;background:#fff;color:var(--grijs);font:inherit;font-size:.75rem;font-weight:700;cursor:pointer}
+.vink svg{width:24px;height:24px;color:#c3d3d6}
+.vink[aria-pressed=true]{background:#1f8a5b;border-color:#1f8a5b;color:#fff}
+.vink[aria-pressed=true] svg{color:#fff}
+.vink:focus-visible{outline:3px solid var(--donker);outline-offset:2px}
+.blok .is-klaar a{background:#eaf6ef;border-color:#b6dcc6}
+.teller{margin-left:auto;font-size:.85rem;font-weight:700;color:var(--grijs);white-space:nowrap}
+.teller.alles{color:#fff;background:#1f8a5b;padding:3px 10px;border-radius:999px}
+.teller.alles::before{content:"✓ "}
 .blok a{display:block;padding:12px 14px;background:#fff;border:2px solid var(--lijn);border-radius:10px;color:var(--donker);font-weight:600;text-decoration:none}
 .blok a:hover,.blok a:focus-visible{border-color:var(--teal);outline:none}
 .leeg{margin:6px 0 2px 52px;color:var(--grijs);font-size:.95rem}
