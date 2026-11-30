@@ -103,7 +103,18 @@ const LESSEN = [
     ],
     filmpjes: [],
   },
-  { nr: 8,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 8,
+    woorden: [
+      { titel: "Moeilijke woorden les 8", link: "https://www.bookwidgets.com/play/DJBRKD2" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 8", link: "https://www.bookwidgets.com/play/7H8K873" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/QJMANQE" },
+    ],
+    filmpjes: [],
+  },
   { nr: 9,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 10, woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
 ];
