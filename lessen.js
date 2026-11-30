@@ -30,7 +30,8 @@ const LESSEN = [
       { titel: "Huiswerk les 2", link: "https://www.bookwidgets.com/play/89AG6N4b-iQAEohWrsQAAA/5H7P458/rbw-huiswerk-le?teacher_id=5224745826516992" },
     ],
     oefenen: [
-      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/fy7AcsHq-iQAEj5lqGQAAA/UJPFTUS/rbw-extra-oefen?teacher_id=5224745826516992" },
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/GNKFUP" },
+      { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/PFFWXPU" },
     ],
     filmpjes: [],
   },
