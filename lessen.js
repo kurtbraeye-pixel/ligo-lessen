@@ -138,6 +138,7 @@ const LESSEN = [
     oefenen: [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/9ENPK95" },
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/CS2MCJ" },
+      { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/VGQX8VU" },
     ],
     filmpjes: [],
   },
