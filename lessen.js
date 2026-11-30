@@ -22,7 +22,18 @@ const LESSEN = [
       { titel: "Filmpje les 1", link: "https://www.youtube.com/watch?v=NGAYzmEZaGA" },
     ],
   },
-  { nr: 2,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 2,
+    woorden: [
+      { titel: "Moeilijke woorden les 2", link: "https://www.bookwidgets.com/play/OkTwi03z-iQAFFh75SQAAA/DH9V7DD/rbw-woorden-les?teacher_id=5224745826516992" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 2", link: "https://www.bookwidgets.com/play/89AG6N4b-iQAEohWrsQAAA/5H7P458/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/fy7AcsHq-iQAEj5lqGQAAA/UJPFTUS/rbw-extra-oefen?teacher_id=5224745826516992" },
+    ],
+    filmpjes: [],
+  },
   { nr: 3,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 4,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 5,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
