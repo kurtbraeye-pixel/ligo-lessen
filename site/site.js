@@ -47,7 +47,11 @@
           const li = maak("li");
           const a = maak("a", null, it.titel);
           a.href = it.link;
-          if (/^https?:/.test(it.link)) { a.target = "_blank"; a.rel = "noopener"; }
+          a.addEventListener("click", function (e) {
+            if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+            e.preventDefault();
+            openKijker(it.titel, it.link);
+          });
           li.appendChild(a); ul.appendChild(li);
         });
         blok.appendChild(ul);
@@ -56,6 +60,60 @@
     });
     det.appendChild(inhoud);
     doel.appendChild(det);
+  });
+
+  // Kijker: opent oefeningen en filmpjes in de site zelf
+  const kijker = maak("div", "kijker");
+  kijker.hidden = true;
+  kijker.setAttribute("role", "dialog");
+  kijker.setAttribute("aria-modal", "true");
+  kijker.innerHTML =
+    '<div class="kijker-balk">' +
+      '<button type="button" class="terug">&larr; Terug</button>' +
+      '<span class="kijker-titel"></span>' +
+      '<a class="apart" target="_blank" rel="noopener" title="Open in een nieuw venster" aria-label="Open in een nieuw venster">&#8599;</a>' +
+    '</div>' +
+    '<div class="kijker-vak"></div>';
+  document.body.appendChild(kijker);
+  const vak = kijker.querySelector(".kijker-vak");
+
+  function youtubeId(url) {
+    const m = url.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/);
+    return m ? m[1] : null;
+  }
+
+  function openKijker(titel, link) {
+    const yt = youtubeId(link);
+    // telkens een nieuw iframe, zodat de terugknop van de gsm goed blijft werken
+    const frame = document.createElement("iframe");
+    frame.allow = "autoplay; fullscreen; encrypted-media; picture-in-picture; microphone";
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.title = titel;
+    frame.src = yt ? "https://www.youtube-nocookie.com/embed/" + yt + "?rel=0" : link;
+    vak.replaceChildren(frame);
+    kijker.classList.toggle("video", !!yt);
+    kijker.querySelector(".kijker-titel").textContent = titel;
+    kijker.querySelector(".apart").href = link;
+    kijker.hidden = false;
+    document.body.classList.add("kijkt");
+    history.pushState({ kijker: true }, "");
+    kijker.querySelector(".terug").focus();
+  }
+
+  function sluitKijker() {
+    kijker.hidden = true;
+    vak.replaceChildren();
+    document.body.classList.remove("kijkt");
+  }
+
+  kijker.querySelector(".terug").addEventListener("click", function () {
+    sluitKijker();
+    if (history.state && history.state.kijker) history.back();
+  });
+  window.addEventListener("popstate", function () { if (!kijker.hidden) sluitKijker(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !kijker.hidden) kijker.querySelector(".terug").click();
   });
 
   // Open een les via de link, bv. index.html#les-3
