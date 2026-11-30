@@ -11,7 +11,10 @@ body{margin:0;background:#f6fafa;font-size:1.1rem;line-height:1.45}
 .gezicht{height:64px;width:64px;border-radius:14px}
 
 main{width:min(760px,100% - 32px);margin:auto;padding:20px 0}
-h1{font-size:1.5rem;margin:4px 0 14px;color:var(--donker)}
+.titelbalk{position:relative;display:flex;align-items:flex-end;min-height:150px;padding:16px max(16px,(100% - 760px)/2);
+  background:linear-gradient(to top,rgba(4,52,70,.8),rgba(4,52,70,.1) 70%),url(verkeersborden.jpg) center 40%/cover}
+.titel{margin:0;color:#fff;font-size:2.1rem;line-height:1.1;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.kies{font-size:1.5rem;margin:4px 0 14px;color:var(--donker)}
 
 .les{background:#fff;border:2px solid var(--lijn);border-radius:16px;margin-bottom:10px;overflow:hidden}
 .les[open]{border-color:var(--teal)}
@@ -38,4 +41,6 @@ footer{width:min(760px,100% - 32px);margin:auto;padding:12px 0 32px;color:var(--
   .inhoud{grid-template-columns:1fr 1fr}
   .ligo{height:90px}
   .gezicht{height:80px;width:80px}
+  .titelbalk{min-height:220px}
+  .titel{font-size:2.8rem}
 }
