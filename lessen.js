@@ -34,7 +34,20 @@ const LESSEN = [
     ],
     filmpjes: [],
   },
-  { nr: 3,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
+  { nr: 3,
+    woorden: [
+      { titel: "Moeilijke woorden les 3", link: "https://www.bookwidgets.com/play/2C8K2g7D-iQAE8cLJSQAAA/SJAB5S5/rbw-woorden-les?teacher_id=5224745826516992" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 3", link: "https://www.bookwidgets.com/play/EnPt-T3_-iQAF_McTKQAAA/BJETNBW/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/yBvKj9h--iQAEQykGGQAAA/JJPDGJT/rbw-extra-oefen?teacher_id=5224745826516992" },
+    ],
+    filmpjes: [
+      { titel: "Filmpje les 3", link: "https://www.youtube.com/watch?v=UWQPHT3gTt8" },
+    ],
+  },
   { nr: 4,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 5,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
   { nr: 6,  woorden: [], huiswerk: [], oefenen: [], filmpjes: [] },
