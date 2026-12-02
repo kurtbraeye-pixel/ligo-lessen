@@ -142,4 +142,18 @@ const LESSEN = [
     ],
     filmpjes: [],
   },
+  { nr: 11,
+    woorden: [
+      { titel: "Moeilijke woorden les 11", link: "https://www.bookwidgets.com/play/6T7cFzYa-iQAExm6bKQAAA/EJCE9EL/rbw-woorden-les?teacher_id=5224745826516992" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 11", link: "https://www.bookwidgets.com/play/5PsXuu1A-iQAF1vS98QAAA/9JC3Y9J/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/3W8J3V" },
+      { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/EFED5ES" },
+      { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/2EHNK2R" },
+    ],
+    filmpjes: [],
+  },
 ];
